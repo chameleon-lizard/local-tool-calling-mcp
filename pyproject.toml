@@ -1,0 +1,12 @@
+[project]
+name = "local-command-run-mcp"
+version = "0.1.0"
+description = "A stdio MCP server for controlled local workspace file access and sandboxed command execution."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+local-command-run-mcp = "local_workspace_agent.server:main"
+
+[tool.setuptools.packages.find]
+include = ["local_workspace_agent*"]
